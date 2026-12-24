@@ -6,7 +6,7 @@ FlashIM is a high-performance & light-weight open-source IM software.  It has se
 
 #### Feature List
 
-FlashIM has implemented these features below£®Remind that we just list the features here related to network communication, as to some other features,  you can explore them in FlashIM by yourself.Ôº?
+FlashIM has implemented these features belowÔºàRemind that we just list the features here related to network communication, as to some other features,  you can explore them in FlashIM by yourself.Ôºâ
 
 - user registering
 
@@ -74,7 +74,7 @@ FlashIM server uses four database tables illustrated below:
 
    
 
-2. Execute commands below to generate executable programs: **chatserver**°¢*fileserver**°¢*imgserver**.
+2. Execute commands below to generate executable programs: **chatserver**„ÄÅ**fileserver**„ÄÅ**imgserver**.
 
    ```shell
    make
@@ -94,7 +94,7 @@ FlashIM server uses four database tables illustrated below:
 
    ###### How to Startup Servers
 
-   **chatserver**„Ä?*fileserver**„Ä?*imgserver** are independent with each other. You can startup one of them in Linux shell or run in daemon mode. Use following commands to run them in daemon mode:
+   **chatserver**„ÄÅ**fileserver**„ÄÅ**imgserver** are independent with each other. You can startup one of them in Linux shell or run in daemon mode. Use following commands to run them in daemon mode:
 
    ```shell
    ./chatserver -d
@@ -159,7 +159,7 @@ FlashIM server uses four database tables illustrated below:
 
    #### PC Client Compiling and Installing
 
-   All you need to do is just that open file **FlashIMClient.sln** in **FlashIMclient/** directory with Visual Studio 2019 and compile it . The solution includes three projects illstrated in the table below:Ôº?
+   All you need to do is just that open file **FlashIMClient.sln** in **FlashIMclient/** directory with Visual Studio 2019 and compile it . The solution includes three projects illstrated in the table below:Ôºö
 
    | Project Name |                       Usage                        |
    | :----------: | :------------------------------------------------: |
@@ -167,7 +167,7 @@ FlashIM server uses four database tables illustrated below:
    | CatchScreen  |     A tool to catch screen in chatting window.     |
    | iUpdateAuto  |     Unzipping downloading files when upgrades.     |
 
-‚Ä?     When compiling finished successfully, the executable programs will be located in directory **FlashIMclient\Bin**. And the configuration file which contains configured lines is located in file **FlashIMclient\Bin\config\FlashIM.ini**. Run **FlashIM.exe** and have fun!     
+‚Äã      When compiling finished successfully, the executable programs will be located in directory **FlashIMclient\Bin**. And the configuration file which contains configured lines is located in file **FlashIMclient\Bin\config\FlashIM.ini**. Run **FlashIM.exe** and have fun!     
 
 
 
@@ -197,10 +197,10 @@ I promise that fatal problem of FlashIM, such as crashing or halting will be sol
 
 #### Contact
 
-At last not the least, if you have any suggestions or questions, welcome to contact with me. China Mainland users can contact with me by joining in my QQ group(**729995516**) or linking my public webchat account(„Ä?*easy_coder**„Ä?.  Also you can send me emails,  my email address is **balloonwj@qq.com**. I am waiting for You sincerely.
+At last not the least, if you have any suggestions or questions, welcome to contact with me. China Mainland users can contact with me by joining in my QQ group(**729995516**) or linking my public webchat account(„Äé**easy_coder**„Äè).  Also you can send me emails,  my email address is **balloonwj@qq.com**. I am waiting for You sincerely.
 
 
-#### Features Snapshot BelowÔº?
+#### Features Snapshot BelowÔºö
 
 ![FlashIM Snapshot](https://github.com/balloonwj/FlashIM/blob/master/snapshots/1.png)
 ![FlashIM Snapshot](https://github.com/balloonwj/FlashIM/blob/master/snapshots/2.png)
